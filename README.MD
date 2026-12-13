@@ -32,6 +32,8 @@
 </td></tr>
 </table>
 
+---
+
 <img width="100%" src="assets/section1.svg" alt="游戏与推理">
 
 <table>
@@ -72,13 +74,15 @@
 
 <img width="100%" src="assets/section3.svg" alt="开源贡献">
 
-**[Memoh](https://github.com/felinics/Memoh)**　<sub>★ 2,844　·　多智能体协作平台　·　Go / Vue / TypeScript</sub>
+**[felinics/Memoh](https://github.com/felinics/Memoh)**　<sub>★ 2,844　·　多智能体协作平台　·　Go / Vue / TypeScript</sub>
 
 将消息通道的媒体读取方式由访问本地目录改为通过 RPC 分块读取服务端文件，恢复分离部署时微信与 QQ 通道的文件发送功能。另修复微信 CDN 上传失败及 HTTP 环境下的剪贴板兼容性问题。
 
 [跨进程媒体读取 #1383](https://github.com/felinics/Memoh/pull/1383)　·　[微信文件上传 #545](https://github.com/felinics/Memoh/pull/545)　·　[剪贴板兼容性 #872](https://github.com/felinics/Memoh/pull/872)
 
-**[Stardew](https://github.com/JevonLee/Stardew)**　<sub>★ 93　·　《星露谷物语》复刻项目　·　Godot 4.6 / GDScript</sub>
+---
+
+**[JevonLee/Stardew](https://github.com/JevonLee/Stardew)**　<sub>★ 93　·　《星露谷物语》复刻项目　·　Godot 4.6 / GDScript</sub>
 
 修复角色进入游戏后直接使用工具导致的移动锁定问题。角色初始化时未设置朝向，导致挥动动作无法匹配对应动画。为角色设置默认朝向后，状态机可在挥动动画结束时正常退出该状态。
 
@@ -87,17 +91,17 @@
 <details>
 <summary><b>其他已合并的贡献 · Simple Voice Tools、SchedU</b></summary>
 
-**Simple Voice Tools**　<sub>★ 47　·　实时音高与频谱分析工具　·　React / TypeScript / Web Audio API</sub>
+**theforeveriris 的。Simple Voice Tools**　<sub>★ 47　·　实时音高与频谱分析工具　·　React / TypeScript / Web Audio API</sub>
 
 复用音频分析节点，消除麦克风重复采集，并减少组件渲染和画布重建次数。根据 [PR #1](https://github.com/theforeveriris/simple-voice-tools-for-trans/pull/1) 的 macOS Chrome 本地测试记录，交互延迟（INP）从 744 ms 降至 24 ms。
 
-**SchedU**　<sub>★ 81　·　课程表应用　·　Flutter / Dart</sub>
+---
+
+**gnahz77/SchedU**　<sub>★ 81　·　课程表应用　·　Flutter / Dart</sub>
 
 校验学期起始日期，将超出可选范围的初始值调整至最近的有效日期，修复日期选择器崩溃问题。[PR #2](https://github.com/gnahz77/SchedU/pull/2)
 
 </details>
-
-<sub>★ 上游仓库 Star 数，统计于 2026-12-14。</sub>
 
 <img width="100%" src="assets/section4.svg" alt="课程设计">
 
