@@ -91,7 +91,8 @@
 <details>
 <summary><b>其他已合并的贡献 · Simple Voice Tools、SchedU</b></summary>
 
-**theforeveriris 的。Simple Voice Tools**　<sub>★ 47　·　实时音高与频谱分析工具　·　React / TypeScript / Web Audio API</sub>
+
+**theforeveriris 的 Simple Voice Tools**　<sub>★ 47　·　实时音高与频谱分析工具　·　React / TypeScript / Web Audio API</sub>
 
 复用音频分析节点，消除麦克风重复采集，并减少组件渲染和画布重建次数。根据 [PR #1](https://github.com/theforeveriris/simple-voice-tools-for-trans/pull/1) 的 macOS Chrome 本地测试记录，交互延迟（INP）从 744 ms 降至 24 ms。
 
@@ -113,6 +114,8 @@
 
 [微信小程序 · Vue 3](https://github.com/HuLunTunTao/SE_Frontend)　·　[管理端 · React](https://github.com/HuLunTunTao/SE_Admin)　·　[业务 API · Bun / Elysia](https://github.com/HuLunTunTao/SE_Backend)　·　[识图 Worker · Rust](https://github.com/HuLunTunTao/SE_ImageSearch)
 
+---
+
 **社区医院就诊管理系统**　<sub>《数据库原理与实践》课设</sub>
 
 同一套 Flutter 客户端按设备开放不同角色。患者在手机上按排班预约、查看处方。桌面端支持医生录入诊断并开方、药剂师按方发药、管理员维护科室和排班。
@@ -120,6 +123,8 @@
 药剂师确认发药时，系统逐项核对药品库存，扣减相应数量并生成发药记录。处方处理完成后不能重复发药。
 
 [客户端 · Flutter](https://github.com/HuLunTunTao/my_hosp_frontend)　·　[后端 · FastAPI / MySQL](https://github.com/HuLunTunTao/my_hosp_backend)
+
+---
 
 **[数据结构与算法可视化学习平台](https://github.com/wangchenxi1113/algorithm_visualization)**　<sub>《数据结构与算法》实训 · 团队协作</sub>
 
@@ -138,7 +143,7 @@
   <sub>Godot · C#</sub>
 - **[The Lost Jet Plane](https://github.com/HuLunTunTao/the_lost_jet_plane)**　使用Godot 4.3制作的2D游戏  
   <sub>Godot 4 · GDScript</sub>
-- **[Bullets and UFO](https://github.com/HuLunTunTao/bullets-and-ufo)**　Godot练习项目  
+- **[Bullets and UFO](https://github.com/HuLunTunTao/bullets-and-ufo)**　Godot的飞机题材练习项目  
   <sub>Godot · GDScript</sub>
 - **[简单Godot背包](https://github.com/HuLunTunTao/sample-godot-inv)**　一个简单的Godot背包系统示例  
   <sub>Godot · GDScript · Python</sub>
@@ -152,13 +157,13 @@
 
 - **[AI 记账](https://github.com/HuLunTunTao/account_book_app)**　用 Flutter 和大语言模型实现的记账应用。  
   <sub>Flutter · Dart</sub>
-- **[Go Playground for Obsidian](https://github.com/HuLunTunTao/go-playground-plugin-for-obsidian)**　在笔记中运行、格式化和分享 Go 代码。  
+- **[Go Playground for Obsidian](https://github.com/HuLunTunTao/go-playground-plugin-for-obsidian)**　Obsidian 插件，借助 Go Playground 官方 API 在笔记中运行、格式化和分享 Go 代码。  
   <sub>TypeScript</sub>
 - **[像素图处理器](https://github.com/HuLunTunTao/pixel_art_processor)　[体验](https://huluntuntao.github.io/pixel_art_processor/)**　在浏览器中去背景、处理精灵图和还原像素网格。  
   <sub>TypeScript · HTML</sub>
-- **[Netlify静态部署工具](https://github.com/HuLunTunTao/NetlifyDeploy)**　不依赖Netlify CLI上传并部署静态项目的工具  
+- **[VSCode插件：Netlify静态部署工具](https://github.com/HuLunTunTao/NetlifyDeploy)**　不依赖Netlify CLI上传并部署静态项目的 VSCode 插件  
   <sub>JavaScript</sub>
-- **[UTF-8转GBK编译包装器](https://github.com/HuLunTunTao/utf8-to-gbk-compiler-wrapper)**　面向编码转换场景的编译包装器  
+- **[UTF-8转GBK编译包装器](https://github.com/HuLunTunTao/utf8-to-gbk-compiler-wrapper)**　一根很简单的面向编码转换场景的编译包装器，用来给win使用  
   <sub>C++</sub>
 
 </details>
@@ -178,7 +183,7 @@
 <details>
 <summary><b>校园与日常工具 · 论文排版、课程资料与 Minecraft 皮肤站</b></summary>
 
-- **[CAU 论文排版](https://github.com/HuLunTunTao/cau-md2docx)　[体验](https://huluntuntao.github.io/cau-md2docx/)**　把 Markdown 课程报告转换为 Word 文档。  
+- **[CAU 论文排版](https://github.com/HuLunTunTao/cau-md2docx)　[体验](https://huluntuntao.github.io/cau-md2docx/)**　把 Markdown 课程报告转换为 Word 文档的纯前端工具/JS脚本。  
   <sub>TypeScript</sub>
 - **[THEOL批量下载工具](https://github.com/HuLunTunTao/theol-batch-downloader)**　用于在THEOL平台批量下载资源的浏览器扩展/脚本  
   <sub>JavaScript</sub>
