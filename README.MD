@@ -11,9 +11,9 @@
   <sub>计算机科学与技术 · 2023 级本科生　／　<a href="https://github.com/HuLunTunTao?tab=repositories">全部仓库</a>　·　<a href="https://github.com/HuLunTunTao/HuLunTunTao">主页源码</a></sub>
 </p>
 
-> <img src="assets/dev.svg" width="75" align="middle" alt="开发中">　**[The Lost Jet ↗](https://github.com/HuLunTunTao/the_lost_jet)**　<sub>太空飞船 RPG · Godot 4.x</sub><br>
+> <img src="assets/dev.svg" width="75" align="middle" alt="开发中">　**[The Lost Voyager ↗](https://github.com/HuLunTunTao/the_lost_voyager)**　<sub>太空飞船 RPG · Godot 4.x</sub><br>
 > 正在开发一款剧情驱动的太空 RPG。玩家驾驶飞船穿行于广袤的星系之间，在太空中享受激烈的战斗与体会感人的故事。智能 NPC 也有自己的目标和故事。<br>
-> <sub>战斗测试录屏</sub>　[驾驶视角 ↗](https://github.com/HuLunTunTao/the_lost_jet/blob/HEAD/docs/images/space_showcase_demo_2.gif)　·　[观战视角 ↗](https://github.com/HuLunTunTao/the_lost_jet/blob/HEAD/docs/images/space_showcase_demo_1.gif)
+> <sub>战斗测试录屏</sub>　[驾驶视角 ↗](https://github.com/HuLunTunTao/the_lost_voyager/blob/HEAD/docs/images/space_showcase_demo_2.gif)　·　[观战视角 ↗](https://github.com/HuLunTunTao/the_lost_voyager/blob/HEAD/docs/images/space_showcase_demo_1.gif)
 
 <table>
 <tr><th width="50%" align="center">GH Find 评分</th><th width="50%" align="center">偏好技术栈</th></tr>
