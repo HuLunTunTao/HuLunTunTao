@@ -21,7 +21,7 @@
   <a href="https://ghfind.com/u/huluntuntao?ref=badge">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://ghfind.com/api/card/mini/huluntuntao?theme=dark" />
-      <img src="https://ghfind.com/api/card/mini/huluntuntao?theme=light&lang=zh" alt="开发者评分卡" width="410" align="middle" />
+      <img src="https://ghfind.com/api/card/mini/huluntuntao?lang=zh" alt="开发者评分卡" width="410" align="middle" />
     </picture>
   </a>
 </td><td align="center">
