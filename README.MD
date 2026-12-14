@@ -112,7 +112,7 @@
 
 图像和文本向量都存放在 PostgreSQL 中，由 pgvector 分别检索。文字搜索同时匹配关键词和语义，再合并两路排名。即使语义检索暂时不可用，关键词搜索仍能返回结果。个性化推荐则根据收藏和购买记录推断偏好。
 
-[微信小程序 · Vue 3](https://github.com/HuLunTunTao/SE_Frontend)　·　[管理端 · React](https://github.com/HuLunTunTao/SE_Admin)　·　[业务 API · Bun / Elysia](https://github.com/HuLunTunTao/SE_Backend)　·　[识图 Worker · Rust](https://github.com/HuLunTunTao/SE_ImageSearch)
+[微信小程序 · Vue 3](https://github.com/HuLunTunTao/SE_Frontend)　·　[管理端 · React](https://github.com/HuLunTunTao/SE_Admin)　·　[业务 API · Bun / Elysia](https://github.com/HuLunTunTao/SE_Backend)　·　[识图 Worker · Rust](https://github.com/HuLunTunTao/SE_ImageSearch)　·　[邮件服务 · Go](https://github.com/HuLunTunTao/go_email_service)
 
 ---
 
